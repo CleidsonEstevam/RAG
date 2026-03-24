@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "RAG.Api.Controllers.RAGController",
+    "Method": "Indexar",
+    "RelativePath": "api/rag/indexar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RAG.Api.Models.IndexarRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RAG.Api.Controllers.RAGController",
+    "Method": "Perguntar",
+    "RelativePath": "api/rag/perguntar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "RAG.Api.Models.PerguntaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

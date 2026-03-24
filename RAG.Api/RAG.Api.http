@@ -1,0 +1,9 @@
+@RAG.Api_HostAddress = https://localhost:7090
+
+POST {{RAG.Api_HostAddress}}/api/rag/embedding
+Content-Type: application/json
+
+{
+  "texto": "teste embedding"
+}
+###
